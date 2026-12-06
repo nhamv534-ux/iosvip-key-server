@@ -1,0 +1,22 @@
+name: VanNhamApp
+options:
+  deploymentTarget:
+    iOS: "16.0"
+
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.vannham.app
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: YES
+
+targets:
+  VanNhamApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: VanNhamApp.swift
+    resources:
+      - path: VanNhamBackground.jpg
+    info:
+      path: Info.plist
